@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#45bcff">
+  <title>Tap Attack</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <i></i><i></i><i></i><i></i>
+  </div>
+  <main>
+    <h1>Tap Attack</h1>
+    <section aria-label="Scoreboard">
+      <div class="label">Score</div>
+      <output id="score">0</output>
+      <div class="best">
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="22" height="22">
+          <path fill="#231c41" d="M3 1h10v1h3v5h-2v2h-3v2H9v2h3v3H4v-3h3v-2H5V9H2V7H0V2h3z"/>
+          <path fill="#ffca22" d="M4 2h8v5h-1v1h-1v2H6V8H5V7H4zM1 3h2v1H2v2h1v1H1zm12 0h2v4h-2V6h1V4h-1zM5 14h6v1H5z"/>
+          <path fill="#fff699" d="M5 3h2v4H5z"/>
+        </svg>
+        Best <span id="best">0</span>
+      </div>
+    </section>
+    <div class="base">
+      <button id="tap">Tap!</button>
+    </div>
+    <button id="reset">
+      <svg aria-hidden="true" viewBox="0 0 16 16" width="17" height="17">
+        <path fill="currentColor" d="M1 1h2v3h2V2h7v2h2v2h1v6h-2v2h-2v1H5v-2H3v-2h3v1h5v-2h1V6h-2V5H6v1H5v1h3v2H1z"/>
+      </svg>
+      Reset
+    </button>
+  </main>
+</body>
+</html>
